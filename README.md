@@ -20,6 +20,7 @@
   <img src="screenshots/learn.png.jpg" width="200" alt="学习 tab: level, reviews and practice">
   <img src="screenshots/profile.png.jpg" width="200" alt="Her profile">
   <img src="screenshots/settings.png.jpg" width="200" alt="Your settings">
+  <img src="screenshots/learning.jpg" width="200" alt="quiz">
 </p>
 
 <p align="center">
