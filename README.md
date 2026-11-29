@@ -16,10 +16,10 @@
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/signup.png" width="200" alt="Sign-up: describe how you met">
-  <img src="screenshots/learn.png" width="200" alt="学习 tab: level, reviews and practice">
-  <img src="screenshots/profile.png" width="200" alt="Her profile">
-  <img src="screenshots/settings.png" width="200" alt="Your settings">
+  <img src="screenshots/signup.png.jpg" width="200" alt="Sign-up: describe how you met">
+  <img src="screenshots/learn.png.jpg" width="200" alt="学习 tab: level, reviews and practice">
+  <img src="screenshots/profile.png.jpg" width="200" alt="Her profile">
+  <img src="screenshots/settings.png.jpg" width="200" alt="Your settings">
 </p>
 
 <p align="center">
